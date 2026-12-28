@@ -1,147 +1,144 @@
-[23:19:47] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.4+7-LTS-189; Oracle Corporation null) on Windows 11 10.0 (amd64)
-[23:19:47] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) for Minecraft 26.3
-[23:19:47] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[23:19:48] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
-[23:19:48] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (2):
+[22:42:34] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.4+7-LTS-189; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[22:42:34] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) for Minecraft 26.3
+[22:42:34] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[22:42:35] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[22:42:35] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (2):
  - Geyser-Spigot (2.12.2-SNAPSHOT), floodgate (2.2.5-SNAPSHOT (b141-81b65cc))
-[23:19:56] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[23:19:57] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[23:19:58] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 1,361.6ms
-[23:20:01] [Worker-Main-3/INFO]: Loaded 1866 advancements
-[23:20:01] [Server thread/INFO]: Starting minecraft server version 26.3
-[23:20:01] [Server thread/INFO]: Loading properties
-[23:20:02] [Server thread/INFO]: This server is running Paper version 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) (Implementing API version 26.3.build.273-stable)
-[23:20:02] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[23:20:02] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[23:20:02] [Server thread/INFO]: Using 4 threads for Netty based IO
-[23:20:03] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
-[23:20:03] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
-[23:20:03] [Server thread/INFO]: Default game type: SURVIVAL
-[23:20:03] [Server thread/INFO]: Generating keypair
-[23:20:03] [Server thread/INFO]: Starting Minecraft server on *:25565
-[23:20:04] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[23:20:04] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[23:20:04] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
-[23:20:06] [Server thread/INFO]: [floodgate] Took 1,566ms to boot Floodgate
-[23:20:06] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.12.2-SNAPSHOT
-[23:20:06] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
-[23:20:06] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
-[23:20:06] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[23:20:06] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[23:20:06] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[23:20:06] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[23:20:06] [Server thread/INFO]: Preparing level "world"
-[23:20:07] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[23:20:07] [Server thread/INFO]: Preparing spawn area: 100%
-[23:20:07] [Server thread/INFO]: Prepared spawn area in 5 ms
-[23:20:07] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[23:20:07] [Server thread/INFO]: Prepared spawn area in 13 ms
-[23:20:07] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[23:20:07] [Server thread/INFO]: Prepared spawn area in 15 ms
-[23:20:07] [Server thread/INFO]: Done preparing level "world" (1.143s)
-[23:20:07] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
-[23:20:08] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.12.2-SNAPSHOT
-[23:20:11] [Server thread/INFO]: [spark] Starting background profiler...
-[23:20:11] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[23:20:11] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[23:20:11] [Server thread/INFO]: [Geyser-Spigot] 
-[23:20:11] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.12.2-b1333 (git-master-52e8a8a)
-[23:20:11] [Server thread/INFO]: [Geyser-Spigot] 
-[23:20:11] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[23:20:13] [Server thread/INFO]: [Geyser-Spigot] Registered 199 custom block overrides.
-[23:20:13] [Server thread/INFO]: [Geyser-Spigot] Registered 2 custom block item overrides.
-[23:20:13] [Server thread/INFO]: [Geyser-Spigot] Registered 7 custom blocks.
-[23:20:16] [Server thread/INFO]: [Geyser-Spigot] Registered 1 custom items
-[23:20:17] [Server thread/INFO]: [Geyser-Spigot] Done (6.107s)! Run /geyser help for help!
-[23:20:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[23:20:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[23:20:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[23:20:18] [ForkJoinPool.commonPool-worker-8/WARN]: [Geyser-Spigot] Only private/shared or local addresses are advertised. Clients need LAN, VPN or routed connectivity to these endpoints. External signaling providers may advertise them; Warden does not relay game traffic.
-[23:20:18] [Server thread/INFO]: Running delayed init tasks
-[23:20:18] [Server thread/INFO]: Done (32.946s)! For help, type "help"
-[23:20:20] [nethernet-provider/INFO]: [Geyser-Spigot] NXS: IPv4 is available for player connections.
-[23:20:21] [nethernet-provider/INFO]: [Geyser-Spigot] Registered with the external signaling service. Players can join at https://mcgraw-raking.tun.ply.gg:19132 (instance ins_CXB9DWieI4ltSCAlCG1TMA).
-[23:20:29] [Paper Async Task Handler Thread - 1/ERROR]: [PaperVersionFetcher] Error while parsing version list
-java.net.UnknownHostException: fill.papermc.io
-	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:569) ~[?:?]
-	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284) ~[?:?]
-	at java.base/java.net.Socket.connect(Socket.java:659) ~[?:?]
-	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
-	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:161) ~[?:?]
-	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:516) ~[?:?]
-	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:604) ~[?:?]
-	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:206) ~[?:?]
-	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:288) ~[?:?]
-	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:963) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:899) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:872) ~[?:?]
-	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1377) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1302) ~[?:?]
-	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223) ~[?:?]
-	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
-	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
+[22:42:44] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[22:42:44] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[22:42:44] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 636.2ms
+[22:42:47] [Worker-Main-4/INFO]: Loaded 1866 advancements
+[22:42:48] [Server thread/INFO]: Starting minecraft server version 26.3
+[22:42:48] [Server thread/INFO]: Loading properties
+[22:42:48] [Server thread/INFO]: This server is running Paper version 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) (Implementing API version 26.3.build.273-stable)
+[22:42:48] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[22:42:48] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[22:42:48] [Server thread/INFO]: Using 4 threads for Netty based IO
+[22:42:49] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
+[22:42:49] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[22:42:49] [Server thread/INFO]: Default game type: SURVIVAL
+[22:42:49] [Server thread/INFO]: Generating keypair
+[22:42:49] [Server thread/INFO]: Starting Minecraft server on *:25565
+[22:42:49] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[22:42:49] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[22:42:49] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
+[22:42:51] [Server thread/INFO]: [floodgate] Took 1,150ms to boot Floodgate
+[22:42:51] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.12.2-SNAPSHOT
+[22:42:51] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
+[22:42:51] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
+[22:42:51] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[22:42:51] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[22:42:51] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[22:42:51] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[22:42:51] [Server thread/INFO]: Preparing level "world"
+[22:42:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[22:42:52] [Server thread/INFO]: Preparing spawn area: 100%
+[22:42:52] [Server thread/INFO]: Prepared spawn area in 10 ms
+[22:42:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[22:42:52] [Server thread/INFO]: Prepared spawn area in 14 ms
+[22:42:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[22:42:52] [Server thread/INFO]: Prepared spawn area in 15 ms
+[22:42:52] [Server thread/INFO]: Done preparing level "world" (0.766s)
+[22:42:52] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
+[22:42:53] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.12.2-SNAPSHOT
+[22:42:55] [Server thread/INFO]: [spark] Starting background profiler...
+[22:42:55] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[22:42:57] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[22:42:57] [Server thread/INFO]: [Geyser-Spigot] 
+[22:42:57] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.12.2-b1333 (git-master-52e8a8a)
+[22:42:57] [Server thread/INFO]: [Geyser-Spigot] 
+[22:42:57] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[22:43:00] [Server thread/INFO]: [Geyser-Spigot] Registered 199 custom block overrides.
+[22:43:00] [Server thread/INFO]: [Geyser-Spigot] Registered 2 custom block item overrides.
+[22:43:00] [Server thread/INFO]: [Geyser-Spigot] Registered 7 custom blocks.
+[22:43:04] [Server thread/INFO]: [Geyser-Spigot] Registered 1 custom items
+[22:43:04] [Server thread/INFO]: [Geyser-Spigot] Done (6.989s)! Run /geyser help for help!
+[22:43:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:43:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:43:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:43:05] [Server thread/INFO]: Running delayed init tasks
+[22:43:05] [Server thread/INFO]: Done (32.453s)! For help, type "help"
+[22:43:05] [ForkJoinPool.commonPool-worker-4/WARN]: [Geyser-Spigot] Only private/shared or local addresses are advertised. Clients need LAN, VPN or routed connectivity to these endpoints. External signaling providers may advertise them; Warden does not relay game traffic.
+[22:43:06] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 4 builds behind ***
+[22:43:06] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[22:43:16] [ForkJoinPool.commonPool-worker-11/WARN]: [Geyser-Spigot] Failed to load locale asset cache: Unable to resolve requested url (https://launchermeta.mojang.com/mc/game/version_manifest.json)! Are you offline?
+[22:43:17] [nethernet-provider/WARN]: [Geyser-Spigot] Could not register with the external signaling service
+java.io.IOException: Provider transport unavailable
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.exchange(ProviderClient.java:2454) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.exchange(ProviderClient.java:2341) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.exchange(ProviderClient.java:2336) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.discover(ProviderClient.java:742) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.startOnce(ProviderClient.java:731) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.attemptStart(ProviderClient.java:698) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.lambda$start$2(ProviderClient.java:687) ~[?:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309) ~[?:?]
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[?:?]
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[?:?]
 	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[23:20:29] [Paper Async Task Handler Thread - 1/ERROR]: [PaperVersionFetcher] Error while parsing version
-java.net.UnknownHostException: fill.papermc.io
-	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:569) ~[?:?]
-	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284) ~[?:?]
-	at java.base/java.net.Socket.connect(Socket.java:659) ~[?:?]
-	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
-	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:161) ~[?:?]
-	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:516) ~[?:?]
-	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:604) ~[?:?]
-	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:206) ~[?:?]
-	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:288) ~[?:?]
-	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:963) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:899) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:872) ~[?:?]
-	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1377) ~[?:?]
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1302) ~[?:?]
-	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223) ~[?:?]
-	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
-	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[?:?]
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[?:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[23:20:29] [Paper Async Task Handler Thread - 1/ERROR]: *** Error obtaining version information! Cannot fetch version info ***
-[23:21:18] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[23:28:43] [Server thread/INFO]: Stopping server
-[23:28:43] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.12.2-SNAPSHOT
-[23:28:43] [Server thread/INFO]: [Geyser-Spigot] Shutting down Geyser.
-[23:28:43] [Server thread/INFO]: [Geyser-Spigot] Geyser shutdown successfully.
-[23:28:43] [Server thread/INFO]: [floodgate] Disabling floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
-[23:28:43] [Server thread/INFO]: Saving players
-[23:28:43] [Server thread/INFO]: Saving worlds
-[23:28:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[23:28:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[23:28:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[23:28:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[23:28:43] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[23:28:43] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[23:28:43] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[23:28:43] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+Caused by: java.util.concurrent.ExecutionException: java.net.ConnectException
+	at java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117) ~[?:?]
+	at Geyser-Spigot.jar//org.cloudburstmc.netty.signaling.ProviderClient.exchange(ProviderClient.java:2435) ~[?:?]
+	... 12 more
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1070) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:223) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.AsyncSSLConnection.connectAsync(AsyncSSLConnection.java:57) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Http2Connection.createAsync(Http2Connection.java:537) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Http2ClientImpl.getConnectionFor(Http2ClientImpl.java:140) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.ExchangeImpl.get(ExchangeImpl.java:108) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Exchange.establishExchange(Exchange.java:367) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsyncImpl(Exchange.java:573) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsync(Exchange.java:396) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.responseAsyncImpl(MultiExchange.java:438) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.lambda$responseAsyncImpl$2(MultiExchange.java:482) ~[java.net.http:?]
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:955) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.uniHandleStage(CompletableFuture.java:971) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.handle(CompletableFuture.java:2399) ~[?:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.responseAsyncImpl(MultiExchange.java:472) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.lambda$responseAsync0$0(MultiExchange.java:358) ~[java.net.http:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniCompose.tryFire(CompletableFuture.java:1171) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:531) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1794) ~[?:?]
+	... 3 more
+Caused by: java.nio.channels.UnresolvedAddressException
+	at java.base/sun.nio.ch.Net.checkAddress(Net.java:144) ~[?:?]
+	at java.base/sun.nio.ch.Net.checkAddress(Net.java:152) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.checkRemote(SocketChannelImpl.java:918) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:936) ~[?:?]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:211) ~[java.net.http:?]
+	... 20 more
+[22:43:18] [User Authenticator #0/INFO]: UUID of player ffij is a4f74129-8fbd-3e6c-aea6-c1af2eee06cb
+[22:43:20] [Server thread/INFO]: System chat: ffij joined the game
+[22:43:20] [Server thread/INFO]: ffij[/127.253.166.81:64266] logged in with entity id 39 at ([minecraft:overworld]-138.4065634648981, 64.0, 34.70100901705305)
+[22:44:07] [Server thread/INFO]: ffij was kicked due to keepalive timeout!
+[22:44:36] [Server thread/INFO]: ffij lost connection: Disconnected
+[22:44:36] [Server thread/INFO]: System chat: ffij left the game
+[22:45:36] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[22:45:45] [User Authenticator #1/INFO]: UUID of player ffij is a4f74129-8fbd-3e6c-aea6-c1af2eee06cb
+[22:45:48] [Server thread/INFO]: System chat: ffij joined the game
+[22:45:48] [Server thread/INFO]: ffij[/127.253.166.81:57826] logged in with entity id 352 at ([minecraft:overworld]-159.76308302756058, 61.42221879460531, 28.69999998807907)
+[22:47:48] [User Authenticator #2/INFO]: UUID of player KuroKusaaa is d867e555-f822-3dc7-9afe-5aff1f80e72f
+[22:47:49] [Server thread/INFO]: System chat: KuroKusaaa joined the game
+[22:47:49] [Server thread/INFO]: KuroKusaaa[/127.22.98.235:62009] logged in with entity id 678 at ([minecraft:overworld]-358.4288631749277, 25.0, -1296.941083125884)
+[22:48:10] [Async Chat Thread - #0/INFO]: [Not Secure] <KuroKusaaa> fij tolol
+[22:50:09] [Server thread/INFO]: ffij lost connection: Disconnected
+[22:50:09] [Server thread/INFO]: System chat: ffij left the game
+[22:50:17] [Server thread/INFO]: KuroKusaaa lost connection: Disconnected
+[22:50:17] [Server thread/INFO]: System chat: KuroKusaaa left the game
+[22:50:22] [User Authenticator #3/INFO]: UUID of player KuroKusaaa is d867e555-f822-3dc7-9afe-5aff1f80e72f
+[22:50:33] [User Authenticator #4/INFO]: UUID of player ffij is a4f74129-8fbd-3e6c-aea6-c1af2eee06cb
+[22:50:33] [Server thread/INFO]: System chat: KuroKusaaa joined the game
+[22:50:33] [Server thread/INFO]: KuroKusaaa[/127.22.98.235:62050] logged in with entity id 1552 at ([minecraft:overworld]-359.7452882009311, 28.0, -1327.7965249191548)
+[22:50:36] [Server thread/INFO]: System chat: ffij joined the game
+[22:50:36] [Server thread/INFO]: ffij[/127.253.166.81:62061] logged in with entity id 1685 at ([minecraft:overworld]-142.81249990776425, 64.0, 42.64744999420918)
+[22:50:41] [Server thread/INFO]: KuroKusaaa lost connection: Disconnected
+[22:50:41] [Server thread/INFO]: System chat: KuroKusaaa left the game
+[22:55:48] [Server thread/WARN]: ffij moved too quickly! 7.3968505859375,0.036777496337890625,7.033954620361328
+[22:57:00] [Server thread/WARN]: ffij moved too quickly! -7.186579465866089,0.8139381408691406,7.489344596862793
+[22:57:58] [Server thread/INFO]: ffij lost connection: Disconnected
+[22:57:58] [Server thread/INFO]: System chat: ffij left the game
+[22:58:58] [Server thread/INFO]: Server empty for 60 seconds, pausing
